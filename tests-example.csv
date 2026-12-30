@@ -1,0 +1,13 @@
+id;name;type;method;path
+T01;Directory scan with dirb;scan;GET;/
+T02;SQL injection in the URL;sqli;GET;/product
+T03;SQL injection inside the POST;sqli;POST;/product
+T04;XSS in the search;xss;GET;/search
+T05;Path traversal;traversal;GET;/file
+T06;Command injection;command;GET;/ping
+T07;50 wrong passwords in a row;bruteforce;POST;/login
+T08;5 wrong passwords (3 to 9 is ATTENTION);bruteforce;POST;/login
+T09;Password sent in the URL;secret;GET;/login
+T10;SQL injection in a header;sqli;GET;/
+T11;PHP code in the User-Agent (log poisoning);logpoisoning;GET;/
+T12;Probing of well-known panels and files;probe;GET;/
